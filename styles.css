@@ -65,3 +65,20 @@ main{padding:6px 6px 30px}.intro{max-width:760px;margin:0 auto 24px;text-align:c
 .board-choice strong{font-family:'Josefin Slab',serif;font-size:18px;color:#4d2d1b}
 .board-choice span{font-size:15px;line-height:1.35}
 @media(max-width:600px){.board-choice{grid-template-columns:1fr}}
+
+
+/* Película promocional de Flamert dentro de Universo */
+.film-promo{position:relative;margin:28px 0 8px;padding:22px;background:rgba(28,24,23,.94);color:#f7f0e7;border:1px solid #8a7869;box-shadow:5px 6px 0 #30190f77;overflow:hidden}
+.film-promo .section-divider{margin:0 0 20px;color:#e5c8a7}
+.film-promo .section-divider:before,.film-promo .section-divider:after{background:#806d5d}
+.film-promo-layout{display:grid;grid-template-columns:minmax(220px, .72fr) minmax(0,1.28fr);gap:26px;align-items:center}
+.film-poster-link{display:block;max-width:390px;margin:0 auto;line-height:0;box-shadow:0 6px 18px #0009}
+.film-poster{width:100%;height:auto;display:block}
+.film-promo-copy{padding:8px 4px}
+.film-kicker{font-family:'Special Elite',Georgia,serif!important;font-size:14px!important;letter-spacing:2px;color:#d8b88d;margin:0 0 8px!important}
+.film-promo-copy h2{font-family:'Josefin Slab',serif;font-size:clamp(27px,3.2vw,39px);line-height:1.1;color:#fff7e9;margin:0 0 14px}
+.film-promo-copy>p:not(.film-kicker){font-size:18px;line-height:1.55;color:#eee2d5}
+.film-meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:18px;padding-top:12px;border-top:1px solid #796858}
+.film-meta p{margin:0;font-family:'Special Elite',Georgia,serif;font-size:16px;color:#e8d5be}
+.film-meta strong{color:#fff4e4}
+@media(max-width:700px){.film-promo{padding:16px}.film-promo-layout{grid-template-columns:1fr;gap:18px}.film-poster-link{max-width:310px}.film-promo-copy h2{font-size:30px}.film-promo-copy>p:not(.film-kicker){font-size:17px}}
