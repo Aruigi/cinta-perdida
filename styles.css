@@ -100,3 +100,19 @@ main{padding:6px 6px 30px}.intro{max-width:760px;margin:0 auto 24px;text-align:c
 .film-promo .film-meta p{margin:0!important;font-family:'Special Elite',Georgia,serif!important;font-size:15px!important;color:#e8d5be!important}
 .film-promo .film-meta strong{color:#fff4e4!important}
 @media(max-width:700px){.film-promo{padding:16px!important}.film-promo .film-promo-layout{grid-template-columns:minmax(0,1fr)!important;gap:18px!important}.film-promo .film-poster-link{max-width:230px!important}.film-promo img.film-poster{max-width:230px!important}.film-promo .film-promo-copy{padding:0!important}.film-promo .film-promo-copy h2{font-size:28px!important}.film-promo .film-promo-copy>p:not(.film-kicker){font-size:16px!important;line-height:1.5!important}}
+
+
+/* V11: corrección firme de la promo cinematográfica */
+.film-promo{display:block!important;width:100%!important;max-width:100%!important;overflow:hidden!important}
+.film-promo .film-promo-layout{display:grid!important;grid-template-columns:minmax(0,280px) minmax(0,1fr)!important;align-items:center!important;gap:24px!important}
+.film-promo .film-poster-link{width:100%!important;max-width:280px!important;margin:0 auto!important}
+.film-promo .film-poster-link img.film-poster{display:block!important;width:100%!important;max-width:280px!important;height:auto!important}
+.film-promo .film-promo-copy{min-width:0!important}
+.film-promo .film-promo-copy h2{font-size:clamp(24px,2.5vw,34px)!important;line-height:1.15!important}
+.film-promo .film-promo-copy>p:not(.film-kicker){font-size:16px!important;line-height:1.55!important}
+@media(max-width:700px){
+ .film-promo .film-promo-layout{grid-template-columns:minmax(0,1fr)!important;gap:18px!important}
+ .film-promo .film-poster-link,.film-promo .film-poster-link img.film-poster{max-width:230px!important}
+ .film-promo .film-promo-copy h2{font-size:25px!important}
+ .film-promo .film-promo-copy>p:not(.film-kicker){font-size:15px!important;line-height:1.5!important}
+}
