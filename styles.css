@@ -82,3 +82,21 @@ main{padding:6px 6px 30px}.intro{max-width:760px;margin:0 auto 24px;text-align:c
 .film-meta p{margin:0;font-family:'Special Elite',Georgia,serif;font-size:16px;color:#e8d5be}
 .film-meta strong{color:#fff4e4}
 @media(max-width:700px){.film-promo{padding:16px}.film-promo-layout{grid-template-columns:1fr;gap:18px}.film-poster-link{max-width:310px}.film-promo-copy h2{font-size:30px}.film-promo-copy>p:not(.film-kicker){font-size:17px}}
+
+
+/* Ajuste de la promo de Flamert: dimensiones controladas y layout adaptable */
+.film-promo{display:block!important;box-sizing:border-box!important;width:100%!important;max-width:100%!important;margin:26px 0 8px!important;padding:22px!important;background:rgba(28,24,23,.96)!important;color:#f7f0e7!important;border:1px solid #8a7869!important;box-shadow:5px 6px 0 #30190f77!important;overflow:hidden!important}
+.film-promo *{box-sizing:border-box!important}
+.film-promo .section-divider{margin:0 0 20px!important;color:#e5c8a7!important}
+.film-promo .section-divider:before,.film-promo .section-divider:after{background:#806d5d!important}
+.film-promo .film-promo-layout{display:grid!important;grid-template-columns:minmax(0,280px) minmax(0,1fr)!important;gap:26px!important;align-items:center!important;width:100%!important}
+.film-promo .film-poster-link{display:block!important;width:100%!important;max-width:280px!important;margin:0 auto!important;padding:0!important;line-height:0!important;box-shadow:0 6px 18px #0009!important}
+.film-promo img.film-poster{display:block!important;width:100%!important;max-width:280px!important;height:auto!important;max-height:none!important;object-fit:contain!important;margin:0!important}
+.film-promo .film-promo-copy{min-width:0!important;padding:8px 4px!important;color:#f7f0e7!important}
+.film-promo .film-kicker{font-family:'Special Elite',Georgia,serif!important;font-size:14px!important;letter-spacing:2px!important;color:#d8b88d!important;margin:0 0 8px!important}
+.film-promo .film-promo-copy h2{font-family:'Josefin Slab',Georgia,serif!important;font-size:clamp(25px,3vw,36px)!important;line-height:1.12!important;color:#fff7e9!important;margin:0 0 14px!important}
+.film-promo .film-promo-copy>p:not(.film-kicker){font-size:17px!important;line-height:1.55!important;color:#eee2d5!important;margin:0 0 12px!important}
+.film-promo .film-meta{display:flex!important;flex-wrap:wrap!important;gap:8px 24px!important;margin-top:16px!important;padding-top:12px!important;border-top:1px solid #796858!important}
+.film-promo .film-meta p{margin:0!important;font-family:'Special Elite',Georgia,serif!important;font-size:15px!important;color:#e8d5be!important}
+.film-promo .film-meta strong{color:#fff4e4!important}
+@media(max-width:700px){.film-promo{padding:16px!important}.film-promo .film-promo-layout{grid-template-columns:minmax(0,1fr)!important;gap:18px!important}.film-promo .film-poster-link{max-width:230px!important}.film-promo img.film-poster{max-width:230px!important}.film-promo .film-promo-copy{padding:0!important}.film-promo .film-promo-copy h2{font-size:28px!important}.film-promo .film-promo-copy>p:not(.film-kicker){font-size:16px!important;line-height:1.5!important}}
